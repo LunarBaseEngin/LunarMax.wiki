@@ -12,7 +12,7 @@ Big data in real time, you really **do not want to**:
 
 5. Then we need an enterprise-level memory solution, enable java programmers to control direct memory, providing constant allocation time and no fragment produced.  
 
-You should use Java Direct Buffer to get a bigger off-heap memory. But LunarMax can do much more for you:
+You should use Java Direct Buffer to get a bigger off-heap memory. But LunarMax can **do much more for you**:
 
 1. No memory fragments will be generated. LunarMax has an internal light weighted GC thread, to clean up small pieces of memories, which is essential for a long-time on-line service. If we use new/delete or malloc/free, after millions of times of operations, the memory allocation becomes slow with a great number of fragments generated.  
 
