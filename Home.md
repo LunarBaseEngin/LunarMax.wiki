@@ -14,9 +14,9 @@ Big data in real time, you really **do not want to**:
 
 You should use Java Direct Buffer to get a bigger off-heap memory. But LunarMax can **do much more for you**:
 
-1. No memory fragments will be generated. LunarMax has an internal light weighted GC thread, to clean up small pieces of memories, which is essential for a long-time on-line service. If we use new/delete or malloc/free, after millions of times of operations, the memory allocation becomes slow with a great number of fragments generated.  
+1. No memory fragments will be generated. LunarMax has an internal light weighted GC thread, to clean up small pieces of memories, which is essential for a long-term on-line service. If we use new/delete or malloc/free, after millions of times of operations, the memory allocation becomes slow with a great number of fragments generated.  
 
-2. Java do not permit us to release the object memory that allocated. GC responds to it. But we don't want the "stop the world" job.  
+2. Java do not permit us to release the object memory that allocated. GC responds to it. But we don't want the "stop the world" job. LunarMax let you control your physical memory as a c++ programmer. 
  
 3. To simplify the deployment. We do not have our clients deploy an extra cache solution for hot data, the server environment should be simple.
 
