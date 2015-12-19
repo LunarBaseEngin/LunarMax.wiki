@@ -22,4 +22,4 @@ You should use Java Direct Buffer to get a bigger off-heap memory. But LunarMax 
 
 4. According to our test, LunarMax allocates/frees memory 3 times faster than default new/delete solution. The longer it runs, the faster it will be comparing to the slowing down new/delete.
 
-5 LunarMax has an internal memory index, searchable for your keys. In other words, it is a memory k-v database, with capability of managing TB in memory data.
+5 LunarMax has an internal memory index, searchable for your keys. In other words, it is a memory k-v database, with capability of managing TB in-memory data.
